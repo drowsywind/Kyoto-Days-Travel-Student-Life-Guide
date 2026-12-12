@@ -1,12 +1,262 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="京都の観光スポット一覧と絞り込み"><title>観光スポット | KYOTO DAYS</title><link rel="stylesheet" href="assets/css/style.css"></head><body><a class="skip-link" href="#main">本文へ移動</a>
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="京都の観光スポットをエリアや所要時間から探して、一日の観光プランを立てられます。"><title>観光スポット | KYOTO DAYS</title><link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/attractions.css">
+</head><body><a class="skip-link" href="#main">本文へ移動</a>
 <header class="site-header"><div class="container header-inner">
 <a class="brand" href="index.html"><span class="brand-mark">京</span><span class="brand-copy"><strong>KYOTO DAYS</strong><small>京都の観光と生活</small></span></a>
 <button class="nav-toggle" aria-expanded="false" aria-controls="globalNav">メニュー</button>
 <nav class="site-nav" id="globalNav" aria-label="メインナビゲーション"><ul><li><a href="index.html" class="">ホーム</a></li><li><a href="about.html" class="">京都</a></li><li><a href="attractions.html" class="active" aria-current="page">観光</a></li><li><a href="food.html" class="">グルメ</a></li><li><a href="student-life.html" class="">暮らし</a></li><li><a href="gallery.html" class="">写真</a></li><li><a href="quiz.html" class="">クイズ</a></li><li><a href="contact.html" class="">お問い合わせ</a></li></ul></nav>
-</div></header><main id="main"><section class="page-hero page-hero--photo"><div class="page-hero-media" aria-hidden="true"><img src="assets/images/fushimi.webp" width="1280" height="853" alt="" fetchpriority="high" decoding="async" style="--focus: 50% 55%"></div><div class="container"><div class="breadcrumbs"><a href="index.html">ホーム</a> / 観光スポット</div><h1>観光スポット</h1><p>京都の定番スポットを、文化・自然・町歩きの3種類に分けて紹介します。</p></div></section><section class="section"><div class="container"><h2 class="visually-hidden">観光スポット一覧</h2><div class="filter-bar"><button class="filter-btn active" data-filter="all" aria-pressed="true">すべて</button><button class="filter-btn" data-filter="culture" aria-pressed="false">文化</button><button class="filter-btn" data-filter="nature" aria-pressed="false">自然</button><button class="filter-btn" data-filter="town" aria-pressed="false">町歩き</button></div><div class="grid grid-3"><div class="card" data-category="culture"><img src="assets/images/kiyomizu.webp" width="1280" height="854" alt="清水寺の実景写真" loading="lazy" decoding="async"><div class="card-body"><span class="chip">文化</span><h3>清水寺</h3><p>舞台と参道を楽しむ定番スポット。</p><a class="card-link" href="kiyomizu.html">詳しく見る →</a></div></div><div class="card" data-category="culture"><img src="assets/images/fushimi.webp" width="1280" height="853" alt="伏見稲荷大社の千本鳥居の実景写真" loading="lazy" decoding="async"><div class="card-body"><span class="chip">文化</span><h3>伏見稲荷大社</h3><p>千本鳥居と稲荷山の参拝路。</p><a class="card-link" href="fushimi.html">詳しく見る →</a></div></div><div class="card" data-category="culture"><img src="assets/images/kinkakuji.webp" width="1280" height="720" alt="金閣寺の実景写真" loading="lazy" decoding="async"><div class="card-body"><span class="chip">文化</span><h3>金閣寺</h3><p>水面に映る金色の舎利殿。</p><a class="card-link" href="kinkakuji.html">詳しく見る →</a></div></div><div class="card" data-category="nature"><img src="assets/images/arashiyama.webp" width="1280" height="960" alt="嵐山・渡月橋の実景写真" loading="lazy" decoding="async"><div class="card-body"><span class="chip">自然</span><h3>嵐山</h3><p>竹林、渡月橋、山の景色。</p><a class="card-link" href="arashiyama.html">詳しく見る →</a></div></div><div class="card" data-category="town"><img src="assets/images/gion.webp" width="1280" height="853" alt="祇園・花見小路の実景写真" loading="lazy" decoding="async"><div class="card-body"><span class="chip">町歩き</span><h3>祇園</h3><p>花見小路と伝統的な町並み。</p><a class="card-link" href="gion.html">詳しく見る →</a></div></div><div class="card" data-category="town"><img src="assets/images/kyoto-station.webp" width="1280" height="853" alt="京都駅の実景写真" loading="lazy" decoding="async"><div class="card-body"><span class="chip">町歩き</span><h3>京都駅周辺</h3><p>交通と買い物に便利な玄関口。</p><a class="card-link" href="transport.html">交通ガイドへ →</a></div></div></div></div></section>
+</div></header><main id="main"><section class="page-hero page-hero--photo"><div class="page-hero-media" aria-hidden="true"><img src="assets/images/fushimi.webp" width="1280" height="853" alt="" fetchpriority="high" decoding="async" style="--focus: 50% 55%"></div><div class="container"><div class="breadcrumbs"><a href="index.html">ホーム</a> / 観光スポット</div><h1>観光スポット</h1><p>エリアと所要時間から、今日の行き先を探す。</p></div></section>
+<section class="container spots" aria-label="観光スポット一覧">
+  <div class="spot-tools" hidden>
+    <div class="spot-views" role="group" aria-label="表示するスポット">
+      <button type="button" id="browse" aria-pressed="true">一覧</button>
+      <button type="button" id="favorites" aria-pressed="false"><svg class="spot-icon" aria-hidden="true"><use href="#icon-Bookmark"/></svg>お気に入り <span id="favorite-count">0</span></button>
+    </div>
+    <button type="button" id="open-plan" aria-haspopup="dialog">
+      <svg class="spot-icon" aria-hidden="true"><use href="#icon-CalendarDays"/></svg>今日のプラン <span id="plan-count">0</span><span id="plan-duration"></span>
+    </button>
+  </div>
+  <div class="spot-filters" hidden>
+    <div class="filter-bar" role="group" aria-label="スポットの種類">
+      <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">すべて</button>
+      <button type="button" class="filter-btn" data-filter="culture" aria-pressed="false">文化</button>
+      <button type="button" class="filter-btn" data-filter="nature" aria-pressed="false">自然</button>
+      <button type="button" class="filter-btn" data-filter="town" aria-pressed="false">町歩き</button>
+    </div>
+    <div class="spot-selects">
+      <select id="area" aria-label="エリア">
+        <option value="">全エリア</option>
+      </select>
+      <select id="duration" aria-label="所要時間">
+        <option value="">所要時間</option>
+        <option value="60">1時間以内</option>
+        <option value="120">2時間以内</option>
+        <option value="half">半日程度</option>
+      </select>
+    </div>
+    <div class="spot-results">
+      <span role="status" id="result-count"></span>
+      <button type="button" id="reset-filters" hidden>条件をクリア</button>
+    </div>
+  </div>
+  <p id="time-note" hidden>伏見稲荷大社は歩くコースによって所要時間が変わります。短いコースなら約1時間です。</p>
+  <p id="storage-warning" role="alert" hidden>ブラウザに保存できないため、このページを開いている間だけ利用できます。</p>
+  <p role="status" class="visually-hidden" id="spot-status"></p>
+  <div class="spot-empty" hidden>
+    <h2></h2>
+    <p></p>
+    <button type="button" class="btn btn-outline">すべてのスポットを見る</button>
+  </div>
+  <div class="grid grid-3">
+      <article class="card" data-spot="kiyomizu" data-category="culture" data-min="90" data-max="90">
+        <img src="assets/images/kiyomizu.webp" width="1280" height="854" alt="清水寺の実景写真" loading="lazy" decoding="async">
+        <div class="card-body">
+          <div class="spot-meta"><span class="chip">文化</span><span class="area">東山・祇園</span></div>
+          <h3><a href="kiyomizu.html">清水寺</a></h3>
+          <p>舞台と参道を楽しむ定番スポット。</p>
+          <dl class="spot-facts">
+            <dt><svg class="spot-icon" aria-hidden="true"><use href="#icon-Clock"/></svg>所要時間</dt><dd>約90分</dd>
+            <dt><svg class="spot-icon" aria-hidden="true"><use href="#icon-Sun"/></svg>おすすめ</dt><dd>午前8時〜10時</dd>
+            <dt><svg class="spot-icon" aria-hidden="true"><use href="#icon-TrainFront"/></svg>アクセス</dt><dd>京都駅からバス＋徒歩</dd>
+          </dl>
+          <div class="spot-links">
+            <a class="card-link" href="kiyomizu.html" aria-label="清水寺の詳細を見る">詳しく見る<svg class="spot-icon" aria-hidden="true"><use href="#icon-ArrowRight"/></svg></a>
+            <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E4%BA%AC%E9%83%BD%20%E6%B8%85%E6%B0%B4%E5%AF%BA" target="_blank" rel="noopener noreferrer" aria-label="清水寺を地図で見る（新しいタブで開きます）"><svg class="spot-icon" aria-hidden="true"><use href="#icon-MapPin"/></svg>地図<svg class="spot-icon" aria-hidden="true"><use href="#icon-ArrowUpRight"/></svg></a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-spot="fushimi" data-category="culture" data-min="60" data-max="180">
+        <img src="assets/images/fushimi.webp" width="1280" height="853" alt="伏見稲荷大社の千本鳥居の実景写真" loading="lazy" decoding="async">
+        <div class="card-body">
+          <div class="spot-meta"><span class="chip">文化</span><span class="area">伏見</span></div>
+          <h3><a href="fushimi.html">伏見稲荷大社</a></h3>
+          <p>千本鳥居と稲荷山の参拝路。</p>
+          <dl class="spot-facts">
+            <dt><svg class="spot-icon" aria-hidden="true"><use href="#icon-Clock"/></svg>所要時間</dt><dd>約60〜180分</dd>
+            <dt><svg class="spot-icon" aria-hidden="true"><use href="#icon-Sun"/></svg>おすすめ</dt><dd>午前7時〜9時</dd>
+            <dt><svg class="spot-icon" aria-hidden="true"><use href="#icon-TrainFront"/></svg>アクセス</dt><dd>JR稲荷駅すぐ</dd>
+          </dl>
+          <div class="spot-links">
+            <a class="card-link" href="fushimi.html" aria-label="伏見稲荷大社の詳細を見る">詳しく見る<svg class="spot-icon" aria-hidden="true"><use href="#icon-ArrowRight"/></svg></a>
+            <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E4%BA%AC%E9%83%BD%20%E4%BC%8F%E8%A6%8B%E7%A8%B2%E8%8D%B7%E5%A4%A7%E7%A4%BE" target="_blank" rel="noopener noreferrer" aria-label="伏見稲荷大社を地図で見る（新しいタブで開きます）"><svg class="spot-icon" aria-hidden="true"><use href="#icon-MapPin"/></svg>地図<svg class="spot-icon" aria-hidden="true"><use href="#icon-ArrowUpRight"/></svg></a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-spot="kinkakuji" data-category="culture" data-min="60" data-max="60">
+        <img src="assets/images/kinkakuji.webp" width="1280" height="720" alt="金閣寺の実景写真" loading="lazy" decoding="async">
+        <div class="card-body">
+          <div class="spot-meta"><span class="chip">文化</span><span class="area">金閣寺周辺</span></div>
+          <h3><a href="kinkakuji.html">金閣寺</a></h3>
+          <p>水面に映る金色の舎利殿。</p>
+          <dl class="spot-facts">
+            <dt><svg class="spot-icon" aria-hidden="true"><use href="#icon-Clock"/></svg>所要時間</dt><dd>約60分</dd>
+            <dt><svg class="spot-icon" aria-hidden="true"><use href="#icon-Sun"/></svg>おすすめ</dt><dd>開門直後</dd>
+            <dt><svg class="spot-icon" aria-hidden="true"><use href="#icon-TrainFront"/></svg>アクセス</dt><dd>市バス＋徒歩</dd>
+          </dl>
+          <div class="spot-links">
+            <a class="card-link" href="kinkakuji.html" aria-label="金閣寺の詳細を見る">詳しく見る<svg class="spot-icon" aria-hidden="true"><use href="#icon-ArrowRight"/></svg></a>
+            <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E4%BA%AC%E9%83%BD%20%E9%87%91%E9%96%A3%E5%AF%BA" target="_blank" rel="noopener noreferrer" aria-label="金閣寺を地図で見る（新しいタブで開きます）"><svg class="spot-icon" aria-hidden="true"><use href="#icon-MapPin"/></svg>地図<svg class="spot-icon" aria-hidden="true"><use href="#icon-ArrowUpRight"/></svg></a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-spot="arashiyama" data-category="nature" data-min="240" data-max="240">
+        <img src="assets/images/arashiyama.webp" width="1280" height="960" alt="嵐山・渡月橋の実景写真" loading="lazy" decoding="async">
+        <div class="card-body">
+          <div class="spot-meta"><span class="chip">自然</span><span class="area">嵐山</span></div>
+          <h3><a href="arashiyama.html">嵐山</a></h3>
+          <p>竹林、渡月橋、山の景色。</p>
+          <dl class="spot-facts">
+            <dt><svg class="spot-icon" aria-hidden="true"><use href="#icon-Clock"/></svg>所要時間</dt><dd>半日（約4時間）</dd>
+            <dt><svg class="spot-icon" aria-hidden="true"><use href="#icon-Sun"/></svg>おすすめ</dt><dd>午前8時頃</dd>
+            <dt><svg class="spot-icon" aria-hidden="true"><use href="#icon-TrainFront"/></svg>アクセス</dt><dd>JR・阪急・嵐電</dd>
+          </dl>
+          <div class="spot-links">
+            <a class="card-link" href="arashiyama.html" aria-label="嵐山の詳細を見る">詳しく見る<svg class="spot-icon" aria-hidden="true"><use href="#icon-ArrowRight"/></svg></a>
+            <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E4%BA%AC%E9%83%BD%20%E5%B5%90%E5%B1%B1" target="_blank" rel="noopener noreferrer" aria-label="嵐山を地図で見る（新しいタブで開きます）"><svg class="spot-icon" aria-hidden="true"><use href="#icon-MapPin"/></svg>地図<svg class="spot-icon" aria-hidden="true"><use href="#icon-ArrowUpRight"/></svg></a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-spot="gion" data-category="town" data-min="90" data-max="90">
+        <img src="assets/images/gion.webp" width="1280" height="853" alt="祇園・花見小路の実景写真" loading="lazy" decoding="async">
+        <div class="card-body">
+          <div class="spot-meta"><span class="chip">町歩き</span><span class="area">東山・祇園</span></div>
+          <h3><a href="gion.html">祇園</a></h3>
+          <p>花見小路と伝統的な町並み。</p>
+          <dl class="spot-facts">
+            <dt><svg class="spot-icon" aria-hidden="true"><use href="#icon-Clock"/></svg>所要時間</dt><dd>約90分</dd>
+            <dt><svg class="spot-icon" aria-hidden="true"><use href="#icon-Sun"/></svg>おすすめ</dt><dd>夕方前</dd>
+            <dt><svg class="spot-icon" aria-hidden="true"><use href="#icon-TrainFront"/></svg>アクセス</dt><dd>京阪祇園四条駅</dd>
+          </dl>
+          <div class="spot-links">
+            <a class="card-link" href="gion.html" aria-label="祇園の詳細を見る">詳しく見る<svg class="spot-icon" aria-hidden="true"><use href="#icon-ArrowRight"/></svg></a>
+            <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E4%BA%AC%E9%83%BD%20%E7%A5%87%E5%9C%92" target="_blank" rel="noopener noreferrer" aria-label="祇園を地図で見る（新しいタブで開きます）"><svg class="spot-icon" aria-hidden="true"><use href="#icon-MapPin"/></svg>地図<svg class="spot-icon" aria-hidden="true"><use href="#icon-ArrowUpRight"/></svg></a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-spot="station" data-category="town" data-min="30" data-max="30">
+        <img src="assets/images/kyoto-station.webp" width="1280" height="853" alt="京都駅の実景写真" loading="lazy" decoding="async">
+        <div class="card-body">
+          <div class="spot-meta"><span class="chip">町歩き</span><span class="area">京都駅周辺</span></div>
+          <h3><a href="transport.html">京都駅周辺</a></h3>
+          <p>交通と買い物に便利な玄関口。</p>
+          <dl class="spot-facts">
+            <dt><svg class="spot-icon" aria-hidden="true"><use href="#icon-Clock"/></svg>所要時間</dt><dd>約30分（散策）</dd>
+            <dt><svg class="spot-icon" aria-hidden="true"><use href="#icon-Sun"/></svg>おすすめ</dt><dd>列車の出発前</dd>
+            <dt><svg class="spot-icon" aria-hidden="true"><use href="#icon-TrainFront"/></svg>アクセス</dt><dd>JR・地下鉄・近鉄 京都駅</dd>
+          </dl>
+          <div class="spot-links">
+            <a class="card-link" href="transport.html" aria-label="京都駅周辺の交通ガイドへ">交通ガイドへ<svg class="spot-icon" aria-hidden="true"><use href="#icon-ArrowRight"/></svg></a>
+            <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E4%BA%AC%E9%83%BD%E9%A7%85" target="_blank" rel="noopener noreferrer" aria-label="京都駅周辺を地図で見る（新しいタブで開きます）"><svg class="spot-icon" aria-hidden="true"><use href="#icon-MapPin"/></svg>地図<svg class="spot-icon" aria-hidden="true"><use href="#icon-ArrowUpRight"/></svg></a>
+          </div>
+        </div>
+      </article>
+  </div>
+</section>
+
+<template id="spot-actions">
+  <button type="button" class="save-spot" aria-pressed="false"><svg class="spot-icon" aria-hidden="true"><use href="#icon-Bookmark"/></svg></button>
+  <button type="button" class="toggle-plan" aria-pressed="false">
+    <svg class="spot-icon" aria-hidden="true"><use href="#icon-Plus"/></svg><svg class="spot-icon" aria-hidden="true"><use href="#icon-Check"/></svg><span>プランに追加</span>
+  </button>
+</template>
+<dialog id="plan" aria-labelledby="plan-title">
+  <div class="plan-heading">
+    <h2 id="plan-title">今日のプラン</h2>
+    <button type="button" class="plan-close" aria-label="閉じる" autofocus><svg class="spot-icon" aria-hidden="true"><use href="#icon-X"/></svg></button>
+  </div>
+  <div class="plan-summary">
+    <div role="status"><span id="stop-count"></span><strong id="total"></strong></div>
+    <p>滞在時間の目安です。スポット間の移動時間は含みません。</p>
+  </div>
+  <ol id="stops"></ol>
+  <p id="empty-plan">行きたい場所の「プランに追加」を押すと、ここに訪問順と合計時間が表示されます。</p>
+  <button type="button" class="btn btn-primary plan-close">スポットを選ぶ</button>
+</dialog>
+<template id="stop">
+  <li><div class="stop-row">
+    <div class="stop-info"><a></a><span></span></div>
+    <div class="stop-actions">
+      <button type="button" data-action="up"><svg class="spot-icon" aria-hidden="true"><use href="#icon-ChevronUp"/></svg></button>
+      <button type="button" data-action="down"><svg class="spot-icon" aria-hidden="true"><use href="#icon-ChevronDown"/></svg></button>
+      <button type="button" data-action="remove"><svg class="spot-icon" aria-hidden="true"><use href="#icon-X"/></svg></button>
+    </div>
+  </div></li>
+</template>
+<!-- Lucide icons, see assets/vendor/lucide-LICENSE.txt -->
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" style="position:absolute">
+  <symbol id="icon-Bookmark" viewBox="0 0 24 24">
+    <path d="M17 3a2 2 0 0 1 2 2v15a1 1 0 0 1-1.496.868l-4.512-2.578a2 2 0 0 0-1.984 0l-4.512 2.578A1 1 0 0 1 5 20V5a2 2 0 0 1 2-2z"/>
+  </symbol>
+  <symbol id="icon-CalendarDays" viewBox="0 0 24 24">
+    <path d="M8 2v4"/>
+    <path d="M16 2v4"/>
+    <rect width="18" height="18" x="3" y="4" rx="2"/>
+    <path d="M3 10h18"/>
+    <path d="M8 14h.01"/>
+    <path d="M12 14h.01"/>
+    <path d="M16 14h.01"/>
+    <path d="M8 18h.01"/>
+    <path d="M12 18h.01"/>
+    <path d="M16 18h.01"/>
+  </symbol>
+  <symbol id="icon-Clock" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="10"/>
+    <path d="M12 6v6l4 2"/>
+  </symbol>
+  <symbol id="icon-Sun" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="4"/>
+    <path d="M12 2v2"/>
+    <path d="M12 20v2"/>
+    <path d="m4.93 4.93 1.41 1.41"/>
+    <path d="m17.66 17.66 1.41 1.41"/>
+    <path d="M2 12h2"/>
+    <path d="M20 12h2"/>
+    <path d="m6.34 17.66-1.41 1.41"/>
+    <path d="m19.07 4.93-1.41 1.41"/>
+  </symbol>
+  <symbol id="icon-TrainFront" viewBox="0 0 24 24">
+    <path d="M8 3.1V7a4 4 0 0 0 8 0V3.1"/>
+    <path d="m9 15-1-1"/>
+    <path d="m15 15 1-1"/>
+    <path d="M9 19c-2.8 0-5-2.2-5-5v-4a8 8 0 0 1 16 0v4c0 2.8-2.2 5-5 5Z"/>
+    <path d="m8 19-2 3"/>
+    <path d="m16 19 2 3"/>
+  </symbol>
+  <symbol id="icon-Plus" viewBox="0 0 24 24">
+    <path d="M5 12h14"/>
+    <path d="M12 5v14"/>
+  </symbol>
+  <symbol id="icon-Check" viewBox="0 0 24 24">
+    <path d="M20 6 9 17l-5-5"/>
+  </symbol>
+  <symbol id="icon-X" viewBox="0 0 24 24">
+    <path d="M18 6 6 18"/>
+    <path d="m6 6 12 12"/>
+  </symbol>
+  <symbol id="icon-ChevronUp" viewBox="0 0 24 24">
+    <path d="m18 15-6-6-6 6"/>
+  </symbol>
+  <symbol id="icon-ChevronDown" viewBox="0 0 24 24">
+    <path d="m6 9 6 6 6-6"/>
+  </symbol>
+  <symbol id="icon-MapPin" viewBox="0 0 24 24">
+    <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/>
+    <circle cx="12" cy="10" r="3"/>
+  </symbol>
+  <symbol id="icon-ArrowRight" viewBox="0 0 24 24">
+    <path d="M5 12h14"/>
+    <path d="m12 5 7 7-7 7"/>
+  </symbol>
+  <symbol id="icon-ArrowUpRight" viewBox="0 0 24 24">
+    <path d="M7 7h10v10"/>
+    <path d="M7 17 17 7"/>
+  </symbol>
+</svg>
 <section class="section-sm"><div class="container"><div class="notice"><strong>混雑対策：</strong>人気スポットは午前9時前、または夕方に訪れると比較的歩きやすくなります。</div></div></section></main><footer class="site-footer"><div class="container">
 <div class="footer-grid"><div><h2>KYOTO DAYS</h2><p>京都を訪れる人と、京都で暮らす留学生のための実用ガイド。</p><p class="footer-source"><a href="credits.html">写真・画像の出典</a></p></div>
 <div><h3>観光</h3><ul><li><a href="attractions.html">観光スポット</a></li><li><a href="food.html">京都グルメ</a></li><li><a href="gallery.html">写真</a></li></ul></div>
 <div><h3>生活</h3><ul><li><a href="transport.html">交通</a></li><li><a href="student-life.html">留学生生活</a></li><li><a href="disaster.html">防災</a></li><li><a href="accommodation.html">宿泊ガイド</a></li><li><a href="site-info.html">サイト情報</a></li></ul></div></div>
 <div class="copyright">&copy; 2026 KYOTO DAYS. Web Programming I Final Project.</div>
-</div></footer><button class="to-top" aria-label="ページ上部へ">↑</button><script src="assets/vendor/gsap.min.js"></script><script src="assets/vendor/ScrollTrigger.min.js"></script><script src="assets/js/motion.js"></script><script src="assets/js/main.js"></script></body></html>
+</div></footer><button class="to-top" aria-label="ページ上部へ">↑</button><script src="assets/vendor/gsap.min.js"></script><script src="assets/vendor/ScrollTrigger.min.js"></script><script src="assets/js/motion.js"></script><script src="assets/js/main.js"></script>
+<script src="assets/js/attractions.js"></script>
+</body></html>

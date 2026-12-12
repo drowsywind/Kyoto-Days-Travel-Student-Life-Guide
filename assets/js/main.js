@@ -99,58 +99,6 @@
     observer.observe(sentinel);
   }
 
-  function initFilters() {
-    const buttons = [...document.querySelectorAll('.filter-btn')];
-    const cards = [...document.querySelectorAll('[data-category]')];
-    if (!buttons.length || !cards.length) return;
-
-    const applyFilter = (activeButton, withMotion = false) => {
-      if (withMotion && activeButton.classList.contains('active')) return;
-      const filter = activeButton.dataset.filter;
-      const willShow = card => filter === 'all' || card.dataset.category === filter;
-
-      const update = () => {
-        buttons.forEach(button => {
-          const isActive = button === activeButton;
-          button.classList.toggle('active', isActive);
-          button.setAttribute('aria-pressed', String(isActive));
-        });
-
-        cards.forEach(card => {
-          card.style.removeProperty('display');
-          card.hidden = !willShow(card);
-        });
-      };
-
-      if (!withMotion || !Motion.canAnimate()) {
-        update();
-        return;
-      }
-
-      const persistentCards = cards.filter(card => !card.hidden && willShow(card));
-      const enteringCards = cards.filter(card => card.hidden && willShow(card));
-      Motion.flip(persistentCards, update);
-
-      enteringCards.forEach((card, index) => {
-        Motion.animate(card, [
-          { opacity: .72, transform: 'translate3d(0, 10px, 0)' },
-          { opacity: 1, transform: 'translate3d(0, 0, 0)' }
-        ], {
-          duration: 620,
-          delay: Math.min(index * 85, 255),
-          easing: 'cubic-bezier(.22, .62, .26, 1)'
-        });
-      });
-    };
-
-    buttons.forEach(button => {
-      button.type = 'button';
-      button.addEventListener('click', () => applyFilter(button, true));
-    });
-
-    applyFilter(buttons.find(button => button.classList.contains('active')) || buttons[0]);
-  }
-
   function initAccordions() {
     const items = [...document.querySelectorAll('.accordion')];
 
@@ -432,7 +380,6 @@
     Motion.initPreferences();
     initNavigation();
     initBackToTop();
-    initFilters();
     initAccordions();
     initLightbox();
     Motion.start();

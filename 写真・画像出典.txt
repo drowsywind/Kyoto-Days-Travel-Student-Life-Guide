@@ -94,10 +94,17 @@ KYOTO DAYS　写真・画像出典
    ライセンス：CC BY 2.0（https://creativecommons.org/licenses/by/2.0/deed.ja）
    出典：https://commons.wikimedia.org/wiki/File:Fuku_wa_uchi_(wagashi).jpg
 
-14. assets/images/hero-emakimono.webp
+14. assets/images/share.jpg
+   内容：リンク共有用の画像（祇園・花見小路の写真に色と文字を重ねたもの）
+   撮影地：京都市　祇園
+   作者：663highland（加工：本サイト）
+   ライセンス：CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/deed.ja）
+   出典：https://commons.wikimedia.org/wiki/File:150124_Gion_Kyoto_Japan01s3.jpg
+
+15. assets/images/hero-emakimono.webp
    内容：絵巻風の京都（「京都について」の見出し）
    制作：生成AIで作成（OpenAI gpt-image、2026年7月）
 
-15. assets/images/disaster.svg
+16. assets/images/disaster.svg
    内容：非常用持ち出し品の図
    制作：生成AIで作成（2026年12月）

@@ -291,8 +291,19 @@
       cancelModalAnimations();
       phase = 'opening';
       returnFocusTo = trigger;
-      lightboxImage.src = sourceImage.currentSrc || sourceImage.src;
+      // Start with the thumbnail that is already loaded, then swap in the full-size photo.
+      const fullSize = sourceImage.src;
+      lightboxImage.src = sourceImage.currentSrc || fullSize;
       lightboxImage.alt = sourceImage.alt;
+      if (lightboxImage.src !== fullSize) {
+        const full = new Image();
+        full.src = fullSize;
+        full.decode()
+          .then(() => {
+            if (currentOperation === operation) lightboxImage.src = fullSize;
+          })
+          .catch(() => undefined);
+      }
       lightbox.classList.add('open');
       lightbox.setAttribute('aria-hidden', 'false');
       document.body.classList.add('modal-open');

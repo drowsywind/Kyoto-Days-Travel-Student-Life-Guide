@@ -5,9 +5,10 @@
 <a class="brand" href="index.html"><span class="brand-mark">京</span><span class="brand-copy"><strong>KYOTO DAYS</strong><small>京都の観光と生活</small></span></a>
 <button class="nav-toggle" aria-expanded="false" aria-controls="globalNav">メニュー</button>
 <nav class="site-nav" id="globalNav" aria-label="メインナビゲーション"><ul><li><a href="index.html" class="">ホーム</a></li><li><a href="about.html" class="">京都</a></li><li><a href="attractions.html" class="active" aria-current="page">観光</a></li><li><a href="food.html" class="">グルメ</a></li><li><a href="student-life.html" class="">暮らし</a></li><li><a href="gallery.html" class="">写真</a></li><li><a href="quiz.html" class="">クイズ</a></li><li><a href="contact.html" class="">お問い合わせ</a></li></ul></nav>
-</div></header><main id="main"><section class="page-hero page-hero--photo"><div class="page-hero-media" aria-hidden="true"><img src="assets/images/fushimi.webp" width="1280" height="853" alt="" fetchpriority="high" decoding="async" style="--focus: 50% 55%"></div><div class="container"><div class="breadcrumbs"><a href="index.html">ホーム</a> / 観光スポット</div><h1>観光スポット</h1><p>エリアと所要時間から、今日の行き先を探す。</p></div></section>
-<section class="container spots" aria-label="観光スポット一覧">
-  <div class="spot-tools" hidden>
+</div></header><main id="main"><section class="page-hero page-hero--photo"><div class="page-hero-media" aria-hidden="true"><img src="assets/images/fushimi.webp" srcset="assets/images/fushimi-480.webp 480w, assets/images/fushimi-900.webp 900w, assets/images/fushimi.webp 1280w" sizes="(max-width: 760px) 66vw, 100vw" width="1280" height="853" alt="" fetchpriority="high" decoding="async" style="--focus: 50% 55%"></div><div class="container"><div class="breadcrumbs"><a href="index.html">ホーム</a> / 観光スポット</div><h1>観光スポット</h1><p>エリアと所要時間から、今日の行き先を探す。</p></div></section>
+<section class="container spots" aria-labelledby="spots-title">
+  <h2 class="visually-hidden" id="spots-title">観光スポット一覧</h2>
+  <div class="spot-tools">
     <div class="spot-views" role="group" aria-label="表示するスポット">
       <button type="button" id="browse" aria-pressed="true">一覧</button>
       <button type="button" id="favorites" aria-pressed="false"><svg class="spot-icon" aria-hidden="true"><use href="#icon-Bookmark"/></svg>お気に入り <span id="favorite-count">0</span></button>
@@ -16,7 +17,7 @@
       <svg class="spot-icon" aria-hidden="true"><use href="#icon-CalendarDays"/></svg>今日のプラン <span id="plan-count">0</span><span id="plan-duration"></span>
     </button>
   </div>
-  <div class="spot-filters" hidden>
+  <div class="spot-filters">
     <div class="filter-bar" role="group" aria-label="スポットの種類">
       <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">すべて</button>
       <button type="button" class="filter-btn" data-filter="culture" aria-pressed="false">文化</button>
@@ -35,7 +36,7 @@
       </select>
     </div>
     <div class="spot-results">
-      <span role="status" id="result-count"></span>
+      <span role="status" id="result-count">6件</span>
       <button type="button" id="reset-filters" hidden>条件をクリア</button>
     </div>
   </div>
@@ -49,7 +50,7 @@
   </div>
   <div class="grid grid-3">
       <article class="card" data-spot="kiyomizu" data-category="culture" data-min="90" data-max="90">
-        <img src="assets/images/kiyomizu.webp" width="1280" height="854" alt="清水寺の実景写真" loading="lazy" decoding="async">
+        <img src="assets/images/kiyomizu.webp" srcset="assets/images/kiyomizu-480.webp 480w, assets/images/kiyomizu-900.webp 900w, assets/images/kiyomizu.webp 1280w" sizes="(max-width: 700px) 66vw, (max-width: 1080px) 47vw, 380px" width="1280" height="854" alt="清水寺の実景写真" loading="lazy" decoding="async">
         <div class="card-body">
           <div class="spot-meta"><span class="chip">文化</span><span class="area">東山・祇園</span></div>
           <h3><a href="kiyomizu.html">清水寺</a></h3>
@@ -66,7 +67,7 @@
         </div>
       </article>
       <article class="card" data-spot="fushimi" data-category="culture" data-min="60" data-max="180">
-        <img src="assets/images/fushimi.webp" width="1280" height="853" alt="伏見稲荷大社の千本鳥居の実景写真" loading="lazy" decoding="async">
+        <img src="assets/images/fushimi.webp" srcset="assets/images/fushimi-480.webp 480w, assets/images/fushimi-900.webp 900w, assets/images/fushimi.webp 1280w" sizes="(max-width: 700px) 66vw, (max-width: 1080px) 47vw, 380px" width="1280" height="853" alt="伏見稲荷大社の千本鳥居の実景写真" loading="lazy" decoding="async">
         <div class="card-body">
           <div class="spot-meta"><span class="chip">文化</span><span class="area">伏見</span></div>
           <h3><a href="fushimi.html">伏見稲荷大社</a></h3>
@@ -83,7 +84,7 @@
         </div>
       </article>
       <article class="card" data-spot="kinkakuji" data-category="culture" data-min="60" data-max="60">
-        <img src="assets/images/kinkakuji.webp" width="1280" height="720" alt="金閣寺の実景写真" loading="lazy" decoding="async">
+        <img src="assets/images/kinkakuji.webp" srcset="assets/images/kinkakuji-480.webp 480w, assets/images/kinkakuji-900.webp 900w, assets/images/kinkakuji.webp 1280w" sizes="(max-width: 700px) 66vw, (max-width: 1080px) 47vw, 380px" width="1280" height="720" alt="金閣寺の実景写真" loading="lazy" decoding="async">
         <div class="card-body">
           <div class="spot-meta"><span class="chip">文化</span><span class="area">金閣寺周辺</span></div>
           <h3><a href="kinkakuji.html">金閣寺</a></h3>
@@ -100,7 +101,7 @@
         </div>
       </article>
       <article class="card" data-spot="arashiyama" data-category="nature" data-min="240" data-max="240">
-        <img src="assets/images/arashiyama.webp" width="1280" height="960" alt="嵐山・渡月橋の実景写真" loading="lazy" decoding="async">
+        <img src="assets/images/arashiyama.webp" srcset="assets/images/arashiyama-480.webp 480w, assets/images/arashiyama-900.webp 900w, assets/images/arashiyama.webp 1280w" sizes="(max-width: 700px) 66vw, (max-width: 1080px) 47vw, 380px" width="1280" height="960" alt="嵐山・渡月橋の実景写真" loading="lazy" decoding="async">
         <div class="card-body">
           <div class="spot-meta"><span class="chip">自然</span><span class="area">嵐山</span></div>
           <h3><a href="arashiyama.html">嵐山</a></h3>
@@ -117,7 +118,7 @@
         </div>
       </article>
       <article class="card" data-spot="gion" data-category="town" data-min="90" data-max="90">
-        <img src="assets/images/gion.webp" width="1280" height="853" alt="祇園・花見小路の実景写真" loading="lazy" decoding="async">
+        <img src="assets/images/gion.webp" srcset="assets/images/gion-480.webp 480w, assets/images/gion-900.webp 900w, assets/images/gion.webp 1280w" sizes="(max-width: 700px) 66vw, (max-width: 1080px) 47vw, 380px" width="1280" height="853" alt="祇園・花見小路の実景写真" loading="lazy" decoding="async">
         <div class="card-body">
           <div class="spot-meta"><span class="chip">町歩き</span><span class="area">東山・祇園</span></div>
           <h3><a href="gion.html">祇園</a></h3>
@@ -134,7 +135,7 @@
         </div>
       </article>
       <article class="card" data-spot="station" data-category="town" data-min="30" data-max="30">
-        <img src="assets/images/kyoto-station.webp" width="1280" height="853" alt="京都駅の実景写真" loading="lazy" decoding="async">
+        <img src="assets/images/kyoto-station.webp" srcset="assets/images/kyoto-station-480.webp 480w, assets/images/kyoto-station-900.webp 900w, assets/images/kyoto-station.webp 1280w" sizes="(max-width: 700px) 66vw, (max-width: 1080px) 47vw, 380px" width="1280" height="853" alt="京都駅の実景写真" loading="lazy" decoding="async">
         <div class="card-body">
           <div class="spot-meta"><span class="chip">町歩き</span><span class="area">京都駅周辺</span></div>
           <h3><a href="transport.html">京都駅周辺</a></h3>

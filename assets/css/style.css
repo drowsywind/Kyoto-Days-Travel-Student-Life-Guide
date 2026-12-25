@@ -294,6 +294,10 @@ td {
   z-index: -2;
 }
 
+.home-cinema-backdrop picture {
+  display: contents;
+}
+
 .home-cinema-backdrop img {
   width: 100%;
   height: 100%;
@@ -1599,7 +1603,7 @@ select[aria-invalid="true"] {
   color: var(--accent-dark);
   text-decoration: underline;
   text-underline-offset: .2em;
-  word-break: break-all;
+  white-space: nowrap;
 }
 
 /* Responsive */
@@ -1800,6 +1804,17 @@ select[aria-invalid="true"] {
   .footer-grid > div:first-child {
     grid-column: 1 / -1;
   }
+
+  .copyright {
+    padding-right: 3.5rem;
+  }
+}
+
+/* The phone hero is a portrait crop that is already centred on the subject. */
+@media (max-width: 480px) {
+  .home-cinema-backdrop img {
+    object-position: center;
+  }
 }
 
 @media (max-width: 520px) {
@@ -1933,11 +1948,6 @@ select[aria-invalid="true"] {
 .motion-ready .home-cinema-backdrop img,
 .motion-ready .page-hero-media img {
   transform: translateZ(0);
-}
-
-.guide-row > *:not(.guide-sweep) {
-  position: relative;
-  z-index: 1;
 }
 
 .guide-sweep {
@@ -2115,22 +2125,78 @@ select[aria-invalid="true"] {
   }
 }
 
-.table-scroll {
-  position: relative; /* keeps visually-hidden spans inside the scroller */
-  overflow-x: auto;
+/* Multi-column tables: rows become cards on phones */
+.data-table th {
+  width: auto;
 }
 
-.credits-table {
-  min-width: 640px;
-}
-
-.credits-table thead th {
+.data-table thead th {
   color: var(--ink-soft);
   font-size: .8rem;
 }
 
-.credits-table tbody th {
-  width: auto;
+.data-table tbody th {
+  min-width: 12rem;
+  font-size: .95rem;
+}
+
+.data-table + .notice {
+  margin-top: 2rem;
+}
+
+.booklet {
+  margin: 1.6rem 0 0;
+}
+
+.booklet + .detail-links {
+  margin-top: .9rem;
+}
+
+.data-table .nowrap {
+  white-space: nowrap;
+}
+
+@media (max-width: 760px) {
+  .data-table,
+  .data-table tbody,
+  .data-table tr,
+  .data-table th,
+  .data-table td {
+    display: block;
+  }
+
+  .data-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .data-table tr {
+    padding: 1.1rem 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .data-table tbody th {
+    padding: 0 0 .4rem;
+    border: 0;
+    font-size: 1.08rem;
+  }
+
+  .data-table td {
+    display: grid;
+    grid-template-columns: 4.75rem minmax(0, 1fr);
+    gap: .75rem;
+    padding: .2rem 0;
+    border: 0;
+  }
+
+  .data-table td::before {
+    content: attr(data-label);
+    font-size: .82rem;
+    line-height: 2.1;
+  }
 }
 
 .prose-block + .grid {

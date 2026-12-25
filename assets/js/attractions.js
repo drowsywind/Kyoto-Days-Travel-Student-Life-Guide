@@ -86,6 +86,7 @@
         empty.querySelector('p').textContent = noFavorites
           ? '写真の右上のしおりを押すと、ここに保存されます。' : '別のエリアや所要時間を選んでみてください。';
       }
+      motion.refresh();
     };
     if (!animate || !motion.canAnimate()) {
       update();
@@ -269,7 +270,5 @@
   window.addEventListener('pageshow', event => {
     if (event.persisted) sync();
   });
-  document.querySelector('.spot-tools').hidden = false;
-  document.querySelector('.spot-filters').hidden = false;
   sync();
 })();

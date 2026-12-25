@@ -496,6 +496,12 @@
       .catch(initFallbackMotion);
   }
 
+  // Filters change the page height, so positions measured at load go stale and
+  // sections further down would never play their entry animation.
+  function refreshScrollPositions() {
+    if (motionContext && ScrollTrigger) ScrollTrigger.refresh(true);
+  }
+
   function animateFlip(elements, mutate) {
     const firstRects = new Map(elements.map(element => [element, element.getBoundingClientRect()]));
     mutate();
@@ -525,6 +531,7 @@
     initPreferences: initMotionPreferences,
     isEnabled: () => motionEnabled,
     prefersReducedMotion,
+    refresh: refreshScrollPositions,
     start: startMotionSystem,
     wait: waitForAnimations
   });

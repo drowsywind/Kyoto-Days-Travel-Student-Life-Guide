@@ -6,7 +6,8 @@
   <meta name="description" content="京都の観光、交通、食文化、留学生生活を一つにまとめた実用ガイド">
   <meta name="theme-color" content="#f5f0e6">
   <title>ホーム | KYOTO DAYS</title>
-  <link rel="preload" as="image" href="assets/images/gion.webp" type="image/webp">
+  <link rel="preload" as="image" href="assets/images/gion-phone.webp" type="image/webp" media="(max-width: 480px)">
+  <link rel="preload" as="image" href="assets/images/gion.webp" type="image/webp" media="(min-width: 480.02px)">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
@@ -37,7 +38,10 @@
 <main id="main">
   <section class="home-intro" aria-labelledby="home-title">
     <div class="home-cinema-backdrop" aria-hidden="true">
-      <img src="assets/images/gion.webp" width="1280" height="853" alt="" fetchpriority="high" decoding="async">
+      <picture>
+        <source media="(max-width: 480px)" srcset="assets/images/gion-phone.webp" width="640" height="853">
+        <img src="assets/images/gion.webp" width="1280" height="853" alt="" fetchpriority="high" decoding="async">
+      </picture>
     </div>
     <div class="home-cinema-vignette" aria-hidden="true"></div>
     <div class="container home-intro-grid">
@@ -63,22 +67,22 @@
       </div>
       <div class="guide-index">
         <a class="guide-row" href="attractions.html">
-          <div class="guide-media"><img src="assets/images/kinkakuji.webp" width="1280" height="720" alt="" loading="lazy" decoding="async"></div>
+          <div class="guide-media"><img src="assets/images/kinkakuji.webp" srcset="assets/images/kinkakuji-480.webp 480w, assets/images/kinkakuji-900.webp 900w, assets/images/kinkakuji.webp 1280w" sizes="(max-width: 520px) 160px, (max-width: 980px) 46vw, 290px" width="1280" height="720" alt="" loading="lazy" decoding="async"></div>
           <div class="guide-body"><span class="guide-label">観光</span><h3>寺社や町を歩く</h3><p>定番の寺社、自然、町歩きの場所。</p></div>
           <span class="arrow" aria-hidden="true">→</span>
         </a>
         <a class="guide-row" href="food.html">
-          <div class="guide-media"><img src="assets/images/kaiseki.webp" width="1280" height="742" alt="" loading="lazy" decoding="async"></div>
+          <div class="guide-media"><img src="assets/images/kaburamushi.webp" srcset="assets/images/kaburamushi-480.webp 480w, assets/images/kaburamushi-900.webp 900w, assets/images/kaburamushi.webp 1600w" sizes="(max-width: 520px) 160px, (max-width: 980px) 46vw, 290px" width="1600" height="1200" alt="" loading="lazy" decoding="async"></div>
           <div class="guide-body"><span class="guide-label">食事</span><h3>京都で食べる</h3><p>京料理、ラーメン、抹茶の甘味。</p></div>
           <span class="arrow" aria-hidden="true">→</span>
         </a>
         <a class="guide-row" href="transport.html">
-          <div class="guide-media"><img src="assets/images/bus.webp" width="1024" height="767" alt="" loading="lazy" decoding="async"></div>
+          <div class="guide-media"><img src="assets/images/bus.webp" srcset="assets/images/bus-480.webp 480w, assets/images/bus-900.webp 900w, assets/images/bus.webp 1024w" sizes="(max-width: 520px) 160px, (max-width: 980px) 46vw, 290px" width="1024" height="767" alt="" loading="lazy" decoding="async"></div>
           <div class="guide-body"><span class="guide-label">交通</span><h3>市内を移動する</h3><p>地下鉄、鉄道、市バスの使い分け。</p></div>
           <span class="arrow" aria-hidden="true">→</span>
         </a>
         <a class="guide-row" href="student-life.html">
-          <div class="guide-media"><img src="assets/images/kyoto-station.webp" width="1280" height="853" alt="" loading="lazy" decoding="async"></div>
+          <div class="guide-media"><img src="assets/images/kyoto-station.webp" srcset="assets/images/kyoto-station-480.webp 480w, assets/images/kyoto-station-900.webp 900w, assets/images/kyoto-station.webp 1280w" sizes="(max-width: 520px) 160px, (max-width: 980px) 46vw, 290px" width="1280" height="853" alt="" loading="lazy" decoding="async"></div>
           <div class="guide-body"><span class="guide-label">生活</span><h3>京都で暮らす</h3><p>留学生活、ごみ分別、防災の基本。</p></div>
           <span class="arrow" aria-hidden="true">→</span>
         </a>
@@ -94,7 +98,7 @@
       </div>
       <div class="featured-places">
         <article class="place-lead">
-          <a href="kiyomizu.html"><img src="assets/images/kiyomizu.webp" width="1280" height="854" loading="lazy" decoding="async" alt="清水寺の本堂と舞台"></a>
+          <a href="kiyomizu.html"><img src="assets/images/kiyomizu.webp" srcset="assets/images/kiyomizu-480.webp 480w, assets/images/kiyomizu-900.webp 900w, assets/images/kiyomizu.webp 1280w" sizes="(max-width: 760px) 66vw, (max-width: 980px) 60vw, 690px" width="1280" height="854" loading="lazy" decoding="async" alt="清水寺の本堂と舞台"></a>
           <div>
             <h3><a href="kiyomizu.html">清水寺</a></h3>
             <p>舞台からの眺めと坂道の参道。朝の早い時間が歩きやすい場所です。</p>
@@ -103,11 +107,11 @@
         </article>
         <div class="place-side">
           <article class="place-story">
-            <a href="fushimi.html"><img src="assets/images/fushimi.webp" width="1280" height="853" loading="lazy" decoding="async" alt="伏見稲荷大社の千本鳥居"></a>
+            <a href="fushimi.html"><img src="assets/images/fushimi.webp" srcset="assets/images/fushimi-480.webp 480w, assets/images/fushimi-900.webp 900w, assets/images/fushimi.webp 1280w" sizes="(max-width: 520px) 160px, (max-width: 980px) 46vw, 200px" width="1280" height="853" loading="lazy" decoding="async" alt="伏見稲荷大社の千本鳥居"></a>
             <div><h3><a href="fushimi.html">伏見稲荷大社</a></h3><p>千本鳥居から稲荷山へ続く参拝路。</p><a class="card-link" href="fushimi.html">訪問ガイドを読む</a></div>
           </article>
           <article class="place-story">
-            <a href="arashiyama.html"><img src="assets/images/arashiyama.webp" width="1280" height="960" loading="lazy" decoding="async" alt="嵐山の渡月橋と山並み"></a>
+            <a href="arashiyama.html"><img src="assets/images/arashiyama.webp" srcset="assets/images/arashiyama-480.webp 480w, assets/images/arashiyama-900.webp 900w, assets/images/arashiyama.webp 1280w" sizes="(max-width: 520px) 160px, (max-width: 980px) 46vw, 200px" width="1280" height="960" loading="lazy" decoding="async" alt="嵐山の渡月橋と山並み"></a>
             <div><h3><a href="arashiyama.html">嵐山</a></h3><p>渡月橋、竹林、寺院を半日かけて歩く地域。</p><a class="card-link" href="arashiyama.html">訪問ガイドを読む</a></div>
           </article>
         </div>

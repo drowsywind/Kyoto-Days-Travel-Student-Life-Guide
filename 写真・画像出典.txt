@@ -1,86 +1,103 @@
 KYOTO DAYS　写真・画像出典
 
-本サイトでは、下記の写真をWikimedia Commonsから取得し、サイトをオフラインでも閲覧できるようにローカル保存しています。
-表示に合わせて縮小・トリミングする場合があります。各写真の著作権・ライセンスは原作者および各ライセンス条件に従います。
+写真は、下記のWikimedia Commonsの写真をローカル保存して使用しています。
+表示に合わせて縮小・トリミングしています。各写真の著作権・ライセンスは原作者および各ライセンス条件に従います。
 
-1. assets/images/fushimi.jpg
+1. assets/images/fushimi.webp
    内容：伏見稲荷大社の千本鳥居
+   撮影地：京都市　伏見稲荷大社
    作者：Basile Morin
-   ライセンス：CC BY-SA 4.0
+   ライセンス：CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/deed.ja）
    出典：https://commons.wikimedia.org/wiki/File:Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine,_Kyoto,_Japan.jpg
 
-2. assets/images/kinkakuji.jpg
+2. assets/images/kinkakuji.webp
    内容：金閣寺
+   撮影地：京都市　金閣寺
    作者：Basile Morin
-   ライセンス：CC BY-SA 4.0
+   ライセンス：CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/deed.ja）
    出典：https://commons.wikimedia.org/wiki/File:Water_reflection_of_Kinkaku-ji_Temple_a_sunny_day,_Kyoto,_Japan.jpg
 
-3. assets/images/arashiyama.jpg
+3. assets/images/arashiyama.webp
    内容：嵐山・渡月橋
+   撮影地：京都市　嵐山
    作者：Blue Lotus
-   ライセンス：CC BY 2.0
+   ライセンス：CC BY 2.0（https://creativecommons.org/licenses/by/2.0/deed.ja）
    出典：https://commons.wikimedia.org/wiki/File:Togetsukyo_in_Kyoto_Arashiyama.jpg
 
-4. assets/images/kiyomizu.jpg
+4. assets/images/kiyomizu.webp
    内容：清水寺
+   撮影地：京都市　清水寺
    作者：Jordy Meow
-   ライセンス：CC BY-SA 3.0
+   ライセンス：CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/deed.ja）
    出典：https://commons.wikimedia.org/wiki/File:Kiyomizu.jpg
 
-5. assets/images/gion.jpg
+5. assets/images/gion.webp
    内容：祇園・花見小路
+   撮影地：京都市　祇園
    作者：663highland
-   ライセンス：CC BY-SA 3.0
+   ライセンス：CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/deed.ja）
    出典：https://commons.wikimedia.org/wiki/File:150124_Gion_Kyoto_Japan01s3.jpg
 
-6. assets/images/kaiseki.jpg
-   内容：懐石料理
-   作者：Chris 73 / Wikimedia Commons
-   ライセンス：CC BY-SA 3.0
-   出典：https://commons.wikimedia.org/wiki/File:Jisaku_Kaiseki_Ryori_01.jpg
+6. assets/images/machiya-cafe.webp
+   内容：祇園の町家店舗
+   撮影地：京都市　祇園
+   作者：Francesco_G
+   ライセンス：CC BY-SA 2.0（https://creativecommons.org/licenses/by-sa/2.0/deed.ja）
+   出典：https://commons.wikimedia.org/wiki/File:Gion_restaurant_by_Francesco_G_in_Kyoto.jpg
 
-7. assets/images/bus.jpg
+7. assets/images/kyoto-station.webp
+   内容：京都駅
+   撮影地：京都市　京都駅
+   作者：MaedaAkihiko
+   ライセンス：CC0 1.0（https://creativecommons.org/publicdomain/zero/1.0/deed.ja）
+   出典：https://commons.wikimedia.org/wiki/File:Kyoto-STA_Central.jpg
+
+8. assets/images/bus.webp
    内容：京都市バス
+   撮影地：京都市　京都駅前
    作者：Mutimaro
-   ライセンス：CC BY-SA 3.0
+   ライセンス：CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/deed.ja）
    出典：https://commons.wikimedia.org/wiki/File:Kyoto-city-bus-1172.jpg
 
-8. assets/images/ramen.jpg
-   内容：醤油ラーメン
-   作者：Quercus acuta
-   ライセンス：CC BY-SA 4.0
-   出典：https://commons.wikimedia.org/wiki/File:Shoyu_Ramen（Tokyo_Ramen）_-_01.jpg
+9. assets/images/subway-matsugasaki.webp
+   内容：京都市営地下鉄20系
+   撮影地：京都市　松ヶ崎駅
+   作者：MaedaAkihiko
+   ライセンス：CC0 1.0（https://creativecommons.org/publicdomain/zero/1.0/deed.ja）
+   出典：https://commons.wikimedia.org/wiki/File:Kyoto-Subway_Series20-2131.jpg
 
-9. assets/images/matcha.jpg
-   内容：抹茶と茶道具
-   作者：Evanhoever
-   ライセンス：CC BY-SA 4.0
-   出典：https://commons.wikimedia.org/wiki/File:Matcha_Scoop.jpg
+10. assets/images/kaburamushi.webp
+   内容：かぶら蒸し
+   撮影地：京都市　一平茶屋
+   作者：Kykk wiki
+   ライセンス：CC0 1.0（https://creativecommons.org/publicdomain/zero/1.0/deed.ja）
+   出典：https://commons.wikimedia.org/wiki/File:Kaburamushi.jpg
 
-10. assets/images/kyoto-station.jpg
-    内容：京都駅
-    作者：MaedaAkihiko
-    ライセンス：CC0 1.0
-    出典：https://commons.wikimedia.org/wiki/File:Kyoto-STA_Central.jpg
+11. assets/images/kyoto-ramen.webp
+   内容：第一旭のラーメン
+   撮影地：京都市　第一旭
+   作者：小倉商事
+   ライセンス：CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/deed.ja）
+   出典：https://commons.wikimedia.org/wiki/File:Daiichiasahi-ramen.jpg
 
-11. assets/images/subway.jpg
-    内容：京都市営地下鉄20系
-    作者：ATTESA-R
-    ライセンス：CC BY-SA 4.0
-    出典：https://commons.wikimedia.org/wiki/File:京都市営地下鉄20系KS31編成_急行_国際会館行.jpg
+12. assets/images/matcha-daigoji.webp
+   内容：抹茶と和菓子
+   撮影地：京都市　醍醐寺
+   作者：MShades
+   ライセンス：CC BY 2.0（https://creativecommons.org/licenses/by/2.0/deed.ja）
+   出典：https://commons.wikimedia.org/wiki/File:Matcha_and_wagashi_by_MShades_at_Daigoji,_Kyoto.jpg
 
-12. assets/images/disaster.svg
-    内容：防災準備を説明する簡易図
-    制作：第41組（本サイト用オリジナル）
+13. assets/images/wagashi-tsuruya.webp
+   内容：鶴屋吉信の和菓子「福は内」
+   撮影地：京都市　上京区
+   作者：merec0
+   ライセンス：CC BY 2.0（https://creativecommons.org/licenses/by/2.0/deed.ja）
+   出典：https://commons.wikimedia.org/wiki/File:Fuku_wa_uchi_(wagashi).jpg
 
-13. assets/images/wagashi.webp
-    内容：季節の練り切り（表示用にWebP変換・トリミング）
-    作者：Nesnad
-    ライセンス：CC BY 4.0
-    出典：https://commons.wikimedia.org/wiki/File:Wagashi_in_Tokyo_area_July_09_2021_05PM.jpeg
+14. assets/images/hero-emakimono.webp
+   内容：絵巻風の京都（「京都について」の見出し）
+   制作：生成AIで作成（OpenAI gpt-image、2026年7月）
 
-14. assets/images/machiya-cafe.webp
-    内容：祇園の町家店舗（表示用にWebP変換・トリミング）
-    作者：Francesco_G
-    ライセンス：CC BY-SA 2.0
-    出典：https://commons.wikimedia.org/wiki/File:Gion_restaurant_by_Francesco_G_in_Kyoto.jpg
+15. assets/images/disaster.svg
+   内容：非常用持ち出し品の図
+   制作：生成AIで作成（2026年12月）

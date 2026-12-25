@@ -259,9 +259,8 @@
 
 .spot-links {
   width: 100%;
-  justify-content: space-between;
   flex-wrap: wrap;
-  gap: .35rem;
+  gap: .35rem .7rem;
   font-size: .83rem;
   font-weight: 600;
 }
@@ -278,6 +277,7 @@
 }
 
 .spot-links .toggle-plan {
+  margin-left: auto;
   padding: 0 .68rem;
   color: var(--accent-dark);
   border: 1px solid var(--accent);
@@ -466,7 +466,7 @@
 }
 
 @media (min-width: 701px) and (max-width: 760px),
-       (min-width: 1081px) and (max-width: 1150px) {
+       (min-width: 1081px) and (max-width: 1200px) {
   .spots .spot-links a svg:last-child {
     display: none;
   }
@@ -532,5 +532,21 @@
 
   .stop-actions {
     margin-left: auto;
+  }
+}
+
+/* On the narrowest phones the plan button, which script adds, takes a row of its own. */
+@media (max-width: 375px) and (scripting: enabled) {
+  .spot-links {
+    align-content: flex-start;
+    min-height: calc(84px + .35rem);
+  }
+}
+
+/* The tools only work with JavaScript. Hiding them here, not in script, avoids a jump on load. */
+@media (scripting: none) {
+  .spot-tools,
+  .spot-filters {
+    display: none;
   }
 }
